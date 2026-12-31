@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ZyvraXAndroid" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#040612</item>
+        <item name="android:navigationBarColor">#040612</item>
+        <item name="android:windowBackground">#040612</item>
+    </style>
+</resources>

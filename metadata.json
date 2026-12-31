@@ -1,0 +1,6 @@
+{
+  "name": "ZYVRA X",
+  "description": "Voice-first autonomous Hindi and English AI assistant built for Bhaiya Lal Pal from Bahar Ganj.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
